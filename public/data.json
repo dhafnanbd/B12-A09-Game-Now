@@ -1,0 +1,560 @@
+[
+  {
+    "id": 1,
+    "title": "Elden Ring",
+    "icon_square_url": "https://upload.wikimedia.org/wikipedia/en/b/b9/Elden_Ring_Box_art.jpg",
+    "poster_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg",
+    "banner_url": "https://preview.redd.it/nzf7mlkli5k71.png?auto=webp&s=8ce1103c1231392893235dc8b7524b035dc5c24a",
+    "cover_url": "https://cdn.arstechnica.net/wp-content/uploads/2024/02/Screenshot-2024-02-21-at-10.07.10%E2%80%AFAM.png",
+    "gallery": [
+      "https://www.godisageek.com/wp-content/uploads/Elden-Ring-combat.jpg",
+      "https://cdn.thewirecutter.com/wp-content/media/2022/03/elden-ring-2048px-0002.jpg?auto=webp&quality=75&crop=1.91:1&width=1200",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6TBcmPzL3TOmhTpKu7F2xy15du8pUiTsREw&s",
+      "https://cdn.oneesports.gg/cdn-data/2022/02/EldenRing_Giant.webp"
+    ],
+    "description": "Elden Ring is an expansive action RPG set within the dark and mysterious Lands Between. Created by FromSoftware and George R. R. Martin, it delivers a vast open world filled with secrets, dungeons, and powerful foes. Players explore freely on horseback, forging their destiny as the Tarnished. The game blends brutal combat, deep lore, and freedom of exploration into one unforgettable experience. Its haunting beauty and interconnected world make it a defining moment for open-world design.",
+    "regular_price": 59.99,
+    "discount_price": 49.99,
+    "rating": 9.8,
+    "release_date": "February 10, 2025",
+    "manufacturer": "Bandai Namco",
+    "developer": "FromSoftware",
+    "genre": "Action RPG",
+    "category": "RPG",
+    "is_featured": true,
+    "is_new": false,
+    "available_platform": {
+      "nintendo": false,
+      "pc": true,
+      "playstation": true,
+      "xbox": true
+    }
+  },
+  {
+    "id": 2,
+    "title": "God of War Ragnarök",
+    "icon_square_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRxFAMCihTSxdPuyGX6xfkqf4OKP2zKPa7Nj7Jb8eJSGUqjZj0Lto5PgmQPmSkQsV78P1pS",
+    "poster_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/2322010/header.jpg",
+    "banner_url": "https://image.api.playstation.com/vulcan/ap/rnd/202207/1117/4uH3OH4dQtHMe2gmdFuth02u.jpg",
+    "cover_url": "https://images8.alphacoders.com/134/1346611.jpeg",
+    "gallery": [
+      "https://live.staticflickr.com/65535/52441662842_0869ee2900_h.jpg",
+      "https://gamingbolt.com/wp-content/uploads/2022/07/god-of-war-ragnarok-1.jpg",
+      "https://rog.asus.com/media/1726892221910.jpg",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpdVhUr-wgV_KCYRefPrlwM7JHzneYhv-EQA&s"
+    ],
+    "description": "God of War Ragnarök continues Kratos and Atreus’s saga as they confront gods, monsters, and destiny in the final chapter of the Norse mythology arc. The story delves deep into themes of family, vengeance, and redemption as the father-son duo faces the impending doom of Ragnarök. Players travel through beautifully realized realms, encountering both allies and foes that challenge their beliefs and strength. With cinematic storytelling and visceral combat, Ragnarök pushes the boundaries of emotional depth and technical brilliance.",
+    "regular_price": 69.99,
+    "discount_price": 59.99,
+    "rating": 9.6,
+    "release_date": "February 10, 2025",
+    "manufacturer": "Sony Interactive Entertainment",
+    "developer": "Santa Monica Studio",
+    "genre": "Action Adventure",
+    "category": "Adventure",
+    "is_featured": true,
+    "is_new": false,
+    "available_platform": {
+      "nintendo": false,
+      "pc": true,
+      "playstation": true,
+      "xbox": false
+    }
+  },
+  {
+    "id": 3,
+    "title": "Cyberpunk 2077",
+    "icon_square_url": "https://upload.wikimedia.org/wikipedia/en/9/9f/Cyberpunk_2077_box_art.jpg",
+    "poster_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg",
+    "banner_url": "https://www.cyberpunk.net/build/images/social-thumbnail-en-ddcf4d23.jpg",
+    "cover_url": "https://gagadget.com/media/uploads/asfdv5cg1280.jpg",
+    "gallery": [
+      "https://i0.wp.com/waytoomany.games/wp-content/uploads/2022/02/Cyberpunk-2077_20220216225610.jpg?ssl=1",
+      "https://images.ladbible.com/resize?type=webp&quality=70&width=3840&fit=contain&gravity=auto&url=https://images.ladbiblegroup.com/v3/assets/bltbc1876152fcd9f07/bltc84db100620e345e/67c71bd2ab5168007f14aea4/cydemo.jpg",
+      "https://i.gadgets360cdn.com/large/Cyberpunk2077_Lucky_number_13_RGB-en_1605854311407.jpg",
+      "https://cdn.images.express.co.uk/img/dynamic/143/590x/1361273_1.jpg"
+    ],
+    "description": "Cyberpunk 2077 immerses players in the chaotic and neon-soaked streets of Night City, a futuristic dystopia obsessed with power and cybernetics. As V, a mercenary for hire, you navigate corporate conspiracies and personal ambitions while seeking an implant that grants immortality. Every decision affects your alliances, morality, and the city’s fate. With its sprawling world, branching stories, and breathtaking visuals, it captures both the beauty and horror of humanity’s technological obsession.",
+    "regular_price": 59.99,
+    "discount_price": 39.99,
+    "rating": 8.7,
+    "release_date": "February 10, 2025",
+    "manufacturer": "CD Projekt",
+    "developer": "CD Projekt Red",
+    "genre": "Open World RPG",
+    "category": "RPG",
+    "is_featured": true,
+    "is_new": false,
+    "available_platform": {
+      "nintendo": false,
+      "pc": true,
+      "playstation": true,
+      "xbox": true
+    }
+  },
+  {
+    "id": 4,
+    "title": "The Legend of Zelda: Tears of the Kingdom",
+    "icon_square_url": "https://upload.wikimedia.org/wikipedia/en/thumb/f/fb/The_Legend_of_Zelda_Tears_of_the_Kingdom_cover.jpg/250px-The_Legend_of_Zelda_Tears_of_the_Kingdom_cover.jpg",
+    "poster_url": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/ncom/en_US/games/switch/t/the-legend-of-zelda-tears-of-the-kingdom-switch/hero",
+    "banner_url": "https://img.asmedia.epimg.net/resizer/v2/UN7EWUQBDJCKXFY347M7APJBRI.jpg?auth=9bbf5b605601f98a161d810fa4a40fe3f7761a39e82b96fa31147b7c2a837e7a&width=644&height=362&smart=true",
+    "cover_url": "https://preview.redd.it/official-4k-version-of-this-artwork-from-my-nintendo-i-v0-o95erb6h9d6c1.png?width=640&crop=smart&auto=webp&s=70007fe9caa987be49c95bda949915ea1886dbd2",
+    "gallery": [
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLXfzONNrbUij6i5o3H0_-559j-7T_4Zw-sA&s",
+      "https://i.ytimg.com/vi/xafuuDlMgs0/maxresdefault.jpg",
+      "https://wallpapers.com/images/hd/the-legend-of-zelda-tears-of-the-kingdom-1920-x-965-wallpaper-acplrqxvzb139xcu.jpg",
+      "https://media.wired.com/photos/645d15509a01d944fee35de1/3:2/w_2560%2Cc_limit/Zelda-Tears-Of-The-Kingdom-Culture-TotK_3rd_54.jpg"
+    ],
+    "description": "The Legend of Zelda: Tears of the Kingdom invites players to once again step into Link’s boots and soar above the clouds of Hyrule. The world expands vertically with floating islands, subterranean depths, and breathtaking landscapes that beg exploration. Armed with new powers, Link crafts weapons and solves intricate puzzles to restore balance. It’s a story of courage, discovery, and the eternal bond between light and darkness. Nintendo delivers another masterclass in freedom and creative gameplay.",
+    "regular_price": 69.99,
+    "discount_price": 64.99,
+    "rating": 9.7,
+    "release_date": "February 10, 2025",
+    "manufacturer": "Nintendo",
+    "developer": "Nintendo EPD",
+    "genre": "Action Adventure",
+    "category": "Adventure",
+    "is_featured": true,
+    "is_new": false,
+    "available_platform": {
+      "nintendo": true,
+      "pc": false,
+      "playstation": false,
+      "xbox": false
+    }
+  },
+  {
+    "id": 5,
+    "title": "Red Dead Redemption 2",
+    "icon_square_url": "https://upload.wikimedia.org/wikipedia/en/4/44/Red_Dead_Redemption_II.jpg",
+    "poster_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/header.jpg",
+    "banner_url": "https://media-rockstargames-com.akamaized.net/mfe6/prod/__common/img/949e0a50124a889b098f73cedc29fb3b.jpg",
+    "cover_url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2021/10/Red-Dead-Redemption-2-Van-der-Linde-gang-cover-art.jpg",
+    "gallery": [
+      "https://sm.ign.com/t/ign_ap/video/r/red-dead-r/red-dead-redemption-2-11-of-our-most-dishonorable-and-evil-m_us4x.1280.jpg",
+      "https://i.redd.it/3a32mbcadsv11.jpg",
+      "https://assets.newsweek.com/wp-content/uploads/2025/08/1186652-red-dead-2-lifelike.jpg?w=1600&quality=75&webp=1",
+      "https://blog.flicks.co.nz/wp-content/uploads/reddeadlandscape.gif"
+    ],
+    "description": "Red Dead Redemption 2 tells a sweeping tale of loyalty, loss, and survival in the final days of America’s outlaw era. As Arthur Morgan, a weary gunslinger, you struggle between the fading ideals of the Van der Linde gang and your own moral compass. The vast open world is alive with wildlife, townsfolk, and countless stories. Every sunset, gunfight, and decision adds to an unforgettable narrative. It’s both a cinematic masterpiece and a love letter to the Wild West.",
+    "regular_price": 59.99,
+    "discount_price": 29.99,
+    "rating": 9.8,
+    "release_date": "February 10, 2025",
+    "manufacturer": "Rockstar Games",
+    "developer": "Rockstar Studios",
+    "genre": "Action Adventure",
+    "category": "Open World",
+    "is_featured": true,
+    "is_new": false,
+    "available_platform": {
+      "nintendo": false,
+      "pc": true,
+      "playstation": true,
+      "xbox": true
+    }
+  },
+  {
+    "id": 6,
+    "title": "Hogwarts Legacy",
+    "icon_square_url": "https://upload.wikimedia.org/wikipedia/en/thumb/0/0b/Hogwarts_legacyboxart.svg/250px-Hogwarts_legacyboxart.svg.png",
+    "poster_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/990080/header.jpg",
+    "banner_url": "https://images7.alphacoders.com/128/1285740.jpg",
+    "cover_url": "https://respawwn.com/wp-content/uploads/2020/09/Hogwarts-Legacy-1800.jpg",
+    "gallery": [
+      "https://i.ytimg.com/vi/T-x_3OgPZk0/hq720.jpg?sqp=-oaymwEXCK4FEIIDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCTjnu5KwSsEz9wqYyfKCl2hKTPHA",
+      "https://images6.alphacoders.com/122/1226373.jpg",
+      "https://img.buzzfeed.com/buzzfeed-static/static/2023-08/2/22/asset/38bc3d254212/sub-buzz-4469-1691014935-1.jpg?downsize=900:*&output-format=auto&output-quality=auto",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUOKuNXP4qH-oE6bcmBlOTOx96YqBn6MB6Mw&s"
+    ],
+    "description": "Hogwarts Legacy lets players live their own magical adventure set in the 1800s wizarding world. As a fifth-year student at Hogwarts, you wield ancient magic to uncover hidden secrets that threaten to tear the realm apart. The castle and its surroundings are rich with detail, mysteries, and creatures to discover. With spell duels, potion brewing, and flight across the open skies, it captures the essence of fantasy exploration. The game offers a chance to truly feel what it means to belong in the world of Harry Potter.",
+    "regular_price": 59.99,
+    "discount_price": 44.99,
+    "rating": 9.1,
+    "release_date": "February 10, 2025",
+    "manufacturer": "Warner Bros. Games",
+    "developer": "Avalanche Software",
+    "genre": "Action RPG",
+    "category": "Adventure",
+    "is_featured": true,
+    "is_new": false,
+    "available_platform": {
+      "nintendo": true,
+      "pc": true,
+      "playstation": true,
+      "xbox": true
+    }
+  },
+  {
+    "id": 7,
+    "title": "Marvel's Spider-Man 2",
+    "icon_square_url": "https://cdn1.epicgames.com/offer/b2818b59c0bb420e9647983dfd254931/EGS_Octopus_InsomniacGamesNixxesSoftware_S2_1200x1600-5831c61378872a1fe233b295fbf3140f",
+    "poster_url": "https://cdn1.epicgames.com/offer/b2818b59c0bb420e9647983dfd254931/EGS_Octopus_InsomniacGamesNixxesSoftware_S1_2560x1440-f27da78f484626718d1e22e7d6950ca5",
+    "banner_url": "https://mir-s3-cdn-cf.behance.net/projects/404/50a576185918715.Y3JvcCwxMzgwLDEwODAsMjg3LDA.png",
+    "cover_url": "https://images.dwncdn.net/images/t_app-cover-l,f_auto/p/f6d7bee2-034e-49bb-a9e9-5debff63d1a7/4252120052/marvels-spider-man-2-screenshot",
+    "gallery": [
+      "https://kotaku.com/app/uploads/2023/10/266382e6723fc2b1865ed2af6206d72c-1200x675.jpg",
+      "https://cdn.mos.cms.futurecdn.net/e5iTFyLq9U2YnxEzypAuBe.jpg",
+      "https://www.themobileindian.com/wp-content/uploads/2023/06/Spider-Man-2-1024x576.png",
+      "https://assetsio.gnwcdn.com/spider-man-2_zJc1USK.jpg?width=570&quality=85&format=jpg&dpr=3&auto=webp"
+    ],
+    "description": "Marvel’s Spider-Man 2 swings into action with Peter Parker and Miles Morales teaming up to defend New York City from new threats. The story weaves personal stakes and superhero challenges, introducing the symbiote and Venom in a heart-pounding narrative. Players can switch between both heroes, each offering unique powers and playstyles. The world is larger, faster, and more dynamic than ever before. With cinematic storytelling and thrilling combat, it redefines superhero gaming for the modern era.",
+    "regular_price": 69.99,
+    "discount_price": 59.99,
+    "rating": 9.9,
+    "release_date": "February 10, 2025",
+    "manufacturer": "Sony Interactive Entertainment",
+    "developer": "Insomniac Games",
+    "genre": "Action Adventure",
+    "category": "Superhero",
+    "is_featured": true,
+    "is_new": false,
+    "available_platform": {
+      "nintendo": false,
+      "pc": false,
+      "playstation": true,
+      "xbox": false
+    }
+  },
+  {
+    "id": 8,
+    "title": "Starfield",
+    "icon_square_url": "https://assets.xboxservices.com/assets/28/98/2898b802-4629-4b5d-b825-e5aee13aab8c.jpg?n=Starfield_GLP-Page-Hero-0_1083x1222_05.jpg",
+    "poster_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1716740/header.jpg",
+    "banner_url": "https://images8.alphacoders.com/131/1317337.jpg",
+    "cover_url": "https://twinfinite.net/wp-content/uploads/2023/09/starfield-cover-3-1.jpg?fit=1200%2C675",
+    "gallery": [
+      "https://images.ctfassets.net/rporu91m20dc/2IMhLJRi9ARJghPjHvN08W/e4cad4ec18c3d9fc423bb9ccc0f5bf87/Starfield_LargeHero_Showcase.jpg",
+      "https://cdn.mos.cms.futurecdn.net/RT47jcRTS4Xq5jm3s2DrtF.jpg",
+      "https://www.gematsu.com/wp-content/uploads/2023/06/Starfield_2023_06-11-23_003.jpg",
+      "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/21882663/Interstellar.jpg?w=1600&h=900&fit=crop"
+    ],
+    "description": "Starfield is Bethesda’s ambitious space RPG, offering a universe of over a thousand planets to explore. Players create their own character and chart their destiny among the stars as part of the Constellation, a group of explorers seeking the origins of humanity. The game blends classic Bethesda storytelling with next-generation world-building. From ship customization to cosmic combat and mysterious alien relics, every choice defines your legacy among the stars. It’s a voyage that captures the wonder and danger of space.",
+    "regular_price": 69.99,
+    "discount_price": 49.99,
+    "rating": 8.9,
+    "release_date": "February 10, 2025",
+    "manufacturer": "Bethesda Softworks",
+    "developer": "Bethesda Game Studios",
+    "genre": "Open World RPG",
+    "category": "Sci-Fi",
+    "is_featured": true,
+    "is_new": false,
+    "available_platform": {
+      "nintendo": false,
+      "pc": true,
+      "playstation": false,
+      "xbox": true
+    }
+  },
+  {
+    "id": 9,
+    "title": "Resident Evil 4 Remake",
+    "icon_square_url": "https://a.allegroimg.com/s512/1136a2/d70140fb429fbd17ed9b9058f057/RESIDENT-EVIL-4-REMAKE-GOLD-EDITION-PC-KLUCZ-STEAM",
+    "poster_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/2050650/header.jpg",
+    "banner_url": "https://images8.alphacoders.com/131/1317334.jpg",
+    "cover_url": "https://akinseagleseye.com/wp-content/uploads/2023/04/re4remake-900x587.jpeg",
+    "gallery": [
+      "https://wallpapers.com/images/thumbnail/resident-evil4-remake-ada-wong-cumdrtfrjnxt8wcv.webp",
+      "https://cdn.mos.cms.futurecdn.net/T8ZZTnCSrUuWaQF7p5D5hM.jpg",
+      "https://variety.com/wp-content/uploads/2023/03/resident-evil.webp",
+      "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/24566347/Resident_Evil_4_Chapter_16_walkthrough_6.jpg"
+    ],
+    "description": "Resident Evil 4 Remake revives one of the most iconic horror games ever made, modernizing every aspect while preserving its legendary tension. Players follow Leon S. Kennedy on a mission to rescue the president’s daughter from a mysterious cult in rural Europe. The remake enhances visuals, combat, and atmosphere to deliver a chilling survival experience. Every shadow, scream, and bullet feels purposeful. It’s a masterclass in how to rebuild a classic for a new generation.",
+    "regular_price": 59.99,
+    "discount_price": 49.99,
+    "rating": 9.4,
+    "release_date": "February 10, 2025",
+    "manufacturer": "Capcom",
+    "developer": "Capcom",
+    "genre": "Survival Horror",
+    "category": "Horror",
+    "is_featured": true,
+    "is_new": false,
+    "available_platform": {
+      "nintendo": false,
+      "pc": true,
+      "playstation": true,
+      "xbox": true
+    }
+  },
+  {
+    "id": 10,
+    "title": "Assassin's Creed Mirage",
+    "icon_square_url": "https://cdn.cdkeys.com/496x700/media/catalog/product/n/e/new_project_-_2023-10-03t152237.171.jpg",
+    "poster_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/2492260/header.jpg",
+    "banner_url": "https://images6.alphacoders.com/131/1316865.jpg",
+    "cover_url": "https://4kwallpapers.com/images/walls/thumbs_3t/13046.jpg",
+    "gallery": [
+      "https://images5.alphacoders.com/127/1271240.jpg",
+      "https://gamingbolt.com/wp-content/uploads/2023/06/assassins-creed-mirage-image-3.jpg",
+      "https://s.yimg.com/ny/api/res/1.2/GztTM_R9utfVy2HYxmkXoQ--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD02NzU7Y2Y9d2VicA--/https://media.zenfs.com/en/gamesradar_237/22939b09453c59a499cbcfe902793fff",
+      "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2022/11/assassins-creed-valhalla-mirage.jpg?w=1600&h=900&fit=crop"
+    ],
+    "description": "Assassin's Creed Mirage returns the franchise to its roots, focusing on stealth, parkour, and precise assassinations. Set in ninth-century Baghdad, you play as Basim, a street thief who becomes a legendary assassin. The bustling city is a playground of rooftops, secrets, and political intrigue. The game blends classic design with modern fluidity, offering both nostalgia and refinement. Mirage celebrates what made the series iconic — a dance of shadows, speed, and silent retribution.",
+    "regular_price": 49.99,
+    "discount_price": 39.99,
+    "rating": 8.8,
+    "release_date": "February 10, 2025",
+    "manufacturer": "Ubisoft",
+    "developer": "Ubisoft Bordeaux",
+    "genre": "Action Adventure",
+    "category": "Stealth",
+    "is_featured": true,
+    "is_new": false,
+    "available_platform": {
+      "nintendo": false,
+      "pc": true,
+      "playstation": true,
+      "xbox": true
+    }
+  },
+  {
+    "id": 11,
+    "title": "Baldur's Gate 3",
+    "icon_square_url": "https://upload.wikimedia.org/wikipedia/en/1/12/Baldur%27s_Gate_3_cover_art.jpg",
+    "poster_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1086940/header.jpg",
+    "banner_url": "https://images8.alphacoders.com/132/1323025.jpg",
+    "cover_url": "https://gaming-cdn.com/images/news/articles/2534/cover/1000x563/baldur-s-gate-3-has-achieved-the-second-best-launch-of-the-year-on-steam-cover64db968342a07.jpg",
+    "gallery": [
+      "https://images8.alphacoders.com/118/thumb-1920-1182583.jpg",
+      "https://imageio.forbes.com/specials-images/imageserve/64e2214cd48e7552d8d8ae1f/2023-08-16-23-06-32/960x0.jpg?format=jpg&width=960",
+      "https://wallpapers.com/images/hd/baldurs-gate3-epic-battle-scene-37fgqiftb0zmvd2m.jpg",
+      "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2023/07/baldurs-gate-preview-gamerant-1-1.jpg"
+    ],
+    "description": "Baldur's Gate 3 is a massive, story-driven RPG that redefines choice and consequence. Set in the Dungeons & Dragons universe, players assemble a party of heroes infected with a mysterious parasite. Every dialogue, battle, and relationship shapes your destiny. The world reacts dynamically to your actions, creating endless narrative possibilities. Its rich writing, cinematic storytelling, and deep tactical combat make it one of the most ambitious RPGs of all time — a game where every decision truly matters.",
+    "regular_price": 69.99,
+    "discount_price": 59.99,
+    "rating": 9.8,
+    "release_date": "February 10, 2025",
+    "manufacturer": "Larian Studios",
+    "developer": "Larian Studios",
+    "genre": "Role-Playing",
+    "category": "Fantasy",
+    "is_featured": true,
+    "is_new": false,
+    "available_platform": {
+      "nintendo": false,
+      "pc": true,
+      "playstation": true,
+      "xbox": true
+    }
+  },
+  {
+    "id": 12,
+    "title": "The Last of Us Part I",
+    "icon_square_url": "https://upload.wikimedia.org/wikipedia/en/8/86/The_Last_of_Us_Part_I_cover.jpg",
+    "poster_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1888930/header.jpg",
+    "banner_url": "https://images5.alphacoders.com/131/1313645.jpg",
+    "cover_url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/01/the-last-of-us-part-2-ii-remastered.jpeg?w=1200&h=675&fit=crop",
+    "gallery": [
+      "https://www.sideshow.com/wp/wp-content/uploads/2024/10/The-Last-of-Us-Part-II-Ellie-plays-guitar.jpg",
+      "https://kotaku.com/app/uploads/2024/12/1dc4382ab927ee59aebda9ca853f91c6-1200x675.jpg",
+      "https://live.staticflickr.com/65535/52323937653_9b3773e8a3_h.jpg",
+      "https://images.immediate.co.uk/production/volatile/sites/3/2024/02/last-of-us-3-7128615.jpg?quality=90&resize=980,654"
+    ],
+    "description": "The Last of Us Part I is a complete reimagining of the award-winning original. It follows Joel and Ellie's journey across a post-apocalyptic America where humanity’s greatest threat is no longer the infected but human desperation itself. Built for the latest hardware, the game features stunning visuals, emotional performances, and intense survival gameplay. It’s a tale of loss, love, and endurance — a benchmark in narrative-driven gaming that remains just as powerful a decade later.",
+    "regular_price": 69.99,
+    "discount_price": 54.99,
+    "rating": 9.7,
+    "release_date": "February 10, 2025",
+    "manufacturer": "Sony Interactive Entertainment",
+    "developer": "Naughty Dog",
+    "genre": "Action Adventure",
+    "category": "Survival",
+    "is_featured": true,
+    "is_new": false,
+    "available_platform": {
+      "nintendo": false,
+      "pc": true,
+      "playstation": true,
+      "xbox": false
+    }
+  },
+  {
+    "id": 13,
+    "title": "Horizon Forbidden West",
+    "icon_square_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWEGuFHiK9YO50VmjVYb081HPo8Qv5zkxr4d9q0rpUbF_rzqhtbyDyFdrHaL1qpu0RQmZXxw&s=10",
+    "poster_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/2420110/header.jpg",
+    "banner_url": "https://images7.alphacoders.com/120/1206308.jpg",
+    "cover_url": "https://assetsio.gnwcdn.com/q3RPdw6EIQpNvK0NVOWZDpsVfBxDptxGE869Vd6gb5s.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+    "gallery": [
+      "https://images6.alphacoders.com/135/1356234.jpeg",
+      "https://media.wired.com/photos/621e76d000c61db612b05fd8/16:9/w_2400,h_1350,c_limit/Games-Horizon-Forbidden-West-Review-top.jpg",
+      "https://cdnb.artstation.com/p/assets/images/images/049/822/687/4k/simon-fetscher-gg-underwaterconcept-2.jpg?1653408020",
+      "https://miro.medium.com/v2/resize:fit:1400/0*DZ2V-2KaZ6f7GUse.jpg"
+    ],
+    "description": "Horizon Forbidden West continues Aloy’s epic adventure across a breathtaking post-apocalyptic America reclaimed by nature. Players explore vast landscapes filled with robotic creatures, ancient ruins, and untold mysteries. The story dives deeper into humanity’s past and the origins of the machines. With fluid combat, deep customization, and a lush open world, it's a triumph of design and storytelling that celebrates both beauty and survival in equal measure.",
+    "regular_price": 69.99,
+    "discount_price": 49.99,
+    "rating": 9.3,
+    "release_date": "February 10, 2025",
+    "manufacturer": "Sony Interactive Entertainment",
+    "developer": "Guerrilla Games",
+    "genre": "Action RPG",
+    "category": "Open World",
+    "is_featured": true,
+    "is_new": false,
+    "available_platform": {
+      "nintendo": false,
+      "pc": true,
+      "playstation": true,
+      "xbox": false
+    }
+  },
+  {
+    "id": 14,
+    "title": "Alan Wake 2",
+    "icon_square_url": "https://upload.wikimedia.org/wikipedia/en/e/ed/Alan_Wake_2_box_art.jpg",
+    "poster_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1867840/header.jpg",
+    "banner_url": "https://images8.alphacoders.com/132/1326212.jpg",
+    "cover_url": "https://cdn-wp.thesportsrush.com/2023/10/0a870139-control-alan-wake-2.jpg?format=auto&w=3840&q=75",
+    "gallery": [
+      "https://assetsio.gnwcdn.com/AlanWake2_screenshot-01342.png?width=1200&height=600&fit=crop&enable=upscale&auto=webp",
+      "https://gamingbolt.com/wp-content/uploads/2021/12/alan-wake-2-image-2.jpg",
+      "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2023/07/alan-wake-2-saga-gameplay.jpg?w=1600&h=900&fit=crop",
+      "https://cdn.mos.cms.futurecdn.net/ZxozAAUsguZBoXWXwETLk.jpg"
+    ],
+    "description": "Alan Wake 2 is a psychological horror masterpiece that blurs the line between reality and nightmare. Years after the disappearance of the writer, the story unfolds through dual protagonists — Alan Wake and FBI agent Saga Anderson. The game’s world is drenched in atmosphere, weaving a haunting narrative filled with mystery, fear, and light versus darkness. Remedy's cinematic storytelling and environmental detail create an unforgettable experience that chills both the heart and mind.",
+    "regular_price": 59.99,
+    "discount_price": 49.99,
+    "rating": 9.1,
+    "release_date": "February 10, 2025",
+    "manufacturer": "Epic Games Publishing",
+    "developer": "Remedy Entertainment",
+    "genre": "Horror",
+    "category": "Thriller",
+    "is_featured": true,
+    "is_new": true,
+    "available_platform": {
+      "nintendo": false,
+      "pc": true,
+      "playstation": true,
+      "xbox": true
+    }
+  },
+  {
+    "id": 15,
+    "title": "Final Fantasy VII Rebirth",
+    "icon_square_url": "https://assets-prd.ignimgs.com/2024/01/19/ff7rebirth-1705691603436.jpg",
+    "poster_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/2569670/header.jpg",
+    "banner_url": "https://images7.alphacoders.com/132/1325354.jpg",
+    "cover_url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2024/02/ff7-rebirth-cloud-sephiroth-and-zack.jpg",
+    "gallery": [
+      "https://preview.redd.it/this-is-the-best-scene-in-rebirth-v0-zactse3ov19e1.jpeg?auto=webp&s=4f394701684a8baac523dd80c9b165af62c6e3d7",
+      "https://cdn.arstechnica.net/wp-content/uploads/2024/02/EN_04_ff7rebirth_SS_0207_Int-copy.jpg",
+      "https://metro.co.uk/wp-content/uploads/2023/09/53187850524_d7690dcb58_k-9c6d.jpg?quality=90&strip=all",
+      "https://assets-prd.ignimgs.com/2024/02/28/ff7-rebirth-ending-explained-aerith-fate2-1709118072107.jpg"
+    ],
+    "description": "Final Fantasy VII Rebirth continues Cloud Strife's journey in a grand reimagining of one of gaming's most iconic stories. With breathtaking visuals, emotionally charged storytelling, and an expanded world beyond Midgar, players experience both nostalgia and discovery. The combat blends real-time action with strategic depth, and every chapter deepens the mythos of this beloved universe. It's a monumental celebration of legacy, loss, and hope — redefined for a new generation.",
+    "regular_price": 69.99,
+    "discount_price": 59.99,
+    "rating": 9.6,
+    "release_date": "February 10, 2025",
+    "manufacturer": "Square Enix",
+    "developer": "Square Enix Creative Business Unit I",
+    "genre": "JRPG",
+    "category": "Fantasy",
+    "is_featured": true,
+    "is_new": true,
+    "available_platform": {
+      "nintendo": false,
+      "pc": false,
+      "playstation": true,
+      "xbox": false
+    }
+  },
+  {
+    "id": 16,
+    "title": "Ghost of Tsushima Director's Cut",
+    "icon_square_url": "https://image.api.playstation.com/vulcan/img/rnd/202108/2018/qaPeN4Sy7ZWym4ra2xm8Kyoo.png",
+    "poster_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/2215430/header.jpg",
+    "banner_url": "https://images6.alphacoders.com/131/1316409.jpg",
+    "cover_url": "https://assets.gamingdeals.com/storage/ghost-of-tsushima-1643976398MPSHd.png",
+    "gallery": [
+      "https://i.guim.co.uk/img/media/0f3c111938e5dab2942115f261f9e9e346fff676/962_276_2667_1600/master/2667.jpg?width=465&dpr=1&s=none&crop=none",
+      "https://sm.pcmag.com/t/pcmag_au/review/g/ghost-of-t/ghost-of-tsushima-directors-cut-for-playstation-5_ket8.1920.jpg",
+      "https://assets.gqindia.com/photos/612488ece3e4c0bf841d090b/16:9/w_1920,h_1080,c_limit/18AF3C01-36FE-4E86-BB92-B9E4412E8639.jpeg",
+      "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/IRE6XYVC3VFXDAXBGJGBKHCUHE.jpg&w=1440&impolicy=high_res"
+    ],
+    "description": "Ghost of Tsushima Director's Cut is a breathtaking samurai epic set in feudal Japan. As Jin Sakai, players embark on a journey to defend their home from the Mongol invasion. Every duel, blade clash, and gust of wind feels alive in a world that celebrates honor, freedom, and sacrifice. The Iki Island expansion adds emotional depth and visual splendor. It's a game that captures the poetry of combat and the quiet soul of its warrior hero.",
+    "regular_price": 59.99,
+    "discount_price": 49.99,
+    "rating": 9.4,
+    "release_date": "February 10, 2025",
+    "manufacturer": "Sony Interactive Entertainment",
+    "developer": "Sucker Punch Productions",
+    "genre": "Action Adventure",
+    "category": "Samurai",
+    "is_featured": true,
+    "is_new": false,
+    "available_platform": {
+      "nintendo": false,
+      "pc": true,
+      "playstation": true,
+      "xbox": false
+    }
+  },
+  {
+    "id": 17,
+    "title": "Sekiro: Shadows Die Twice",
+    "icon_square_url": "https://store-images.s-microsoft.com/image/apps.62583.69038865179152125.ddcc0d78-9e3a-4110-94b3-6df63908553a.a11fb042-6f04-475e-83c0-01bfb83117d4",
+    "poster_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/814380/header.jpg",
+    "banner_url": "https://images7.alphacoders.com/131/1317338.jpg",
+    "cover_url": "https://cdn.theouterhaven.net/wp-content/uploads/2019/04/sekiro-shadows-die-twice-reveal-03.jpg",
+    "gallery": [
+      "https://sekiroshadowsdietwice.wiki.fextralife.com/file/Sekiro-Shadows-Die-Twice/sekiro_shadows_die_twice_5_wiki_guide-min.jpg",
+      "https://d1lss44hh2trtw.cloudfront.net/resize?type=webp&url=https%3A%2F%2Fshacknews-www.s3.amazonaws.com%2Fassets%2Farticle%2F2019%2F03%2F28%2Fsekiro-shadows-die-twice-review-souls-reborne_feature.jpg&width=1032&sign=FwtSVSoHbYAdxbz0GEDpnOeC9HrRy4wCxHau8HtU7Ww",
+      "https://i0.wp.com/bloody-disgusting.com/wp-content/uploads/2019/03/sekiro-shadows-die-twice-02.jpg?resize=740%2C416&ssl=1",
+      "https://cdn.mos.cms.futurecdn.net/PxVLQBm4ttmH4V2RRHLtpW-1920-80.jpg"
+    ],
+    "description": "Sekiro: Shadows Die Twice delivers an intense blend of swordsmanship and stealth in a mythic vision of Sengoku-era Japan. As the Wolf, a loyal shinobi seeking vengeance, players master precision combat and supernatural techniques. Every enemy is a test of skill and patience. Its poetic brutality and unmatched challenge earned it universal acclaim. Sekiro isn’t just a game — it’s a meditation on discipline, death, and rebirth.",
+    "regular_price": 59.99,
+    "discount_price": 39.99,
+    "rating": 9.6,
+    "release_date": "February 10, 2025",
+    "manufacturer": "Activision",
+    "developer": "FromSoftware",
+    "genre": "Action",
+    "category": "Soulslike",
+    "is_featured": true,
+    "is_new": false,
+    "available_platform": {
+      "nintendo": false,
+      "pc": true,
+      "playstation": true,
+      "xbox": true
+    }
+  },
+  {
+    "id": 18,
+    "title": "Diablo IV",
+    "icon_square_url": "https://upload.wikimedia.org/wikipedia/en/thumb/1/1c/Diablo_IV_cover_art.png/250px-Diablo_IV_cover_art.png",
+    "poster_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/2344520/header.jpg",
+    "banner_url": "https://images6.alphacoders.com/131/1316899.jpg",
+    "cover_url": "https://assets-prd.ignimgs.com/2024/07/25/whoopi-goldberg-key-to-hell-1721913377329.jpg",
+    "gallery": [
+      "https://media.mmorpg.com/images/heroes/posts/135325.jpg",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXaGxFiCtfRWqIN5prPAn1WVAtHuxjZ0WVIQ&s",
+      "https://www.mercurynews.com/wp-content/uploads/2023/05/miscgameplay_ghouls_dd_001.jpg",
+      "https://static.icy-veins.com/wp/wp-content/uploads/2025/09/d4-season10-official-art.webp"
+    ],
+    "description": "Diablo IV returns to the dark gothic roots of the franchise, where demons and angels wage eternal war over the fate of Sanctuary. Players choose from diverse classes and carve their own bloody path through the open world. With haunting visuals, visceral combat, and deep progression systems, every encounter feels dangerous and rewarding. The return of Lilith marks a chilling new chapter for the series — one filled with temptation, tragedy, and power.",
+    "regular_price": 69.99,
+    "discount_price": 49.99,
+    "rating": 9.0,
+    "release_date": "February 10, 2025",
+    "manufacturer": "Blizzard Entertainment",
+    "developer": "Blizzard Entertainment",
+    "genre": "Action RPG",
+    "category": "Dark Fantasy",
+    "is_featured": true,
+    "is_new": false,
+    "available_platform": {
+      "nintendo": false,
+      "pc": true,
+      "playstation": true,
+      "xbox": true
+    }
+  }
+]
